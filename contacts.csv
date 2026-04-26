@@ -1,0 +1,5 @@
+name,email,birthday,group,phone,phone_type
+John Doe,john@gmail.com,1990-05-15,Work,+1234567890,mobile
+Jane Smith,jane@yahoo.com,1988-08-22,Friend,+0987654321,home
+Bob Johnson,bob@hotmail.com,1995-03-10,Family,+1122334455,work
+Alice Brown,alice@gmail.com,1992-11-30,Other,+5544332211,mobile
